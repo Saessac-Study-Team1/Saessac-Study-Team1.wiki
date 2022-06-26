@@ -1,10 +1,10 @@
-## Welcome to the Saessac-Study-Team1 wiki! 🌱☘️🌿🍀
+## 🙋‍♀️🙋Welcome to the Saessac-Study-Team1 wiki! 🌱☘️🌿🍀
 <p align="center"><img src="https://user-images.githubusercontent.com/104304569/175795579-9672ad38-7e43-4bca-b15b-a3747c44aa70.png" /></p>
 
 
 ***
 
-# Team Saessac
+# 🌴Team Saessac
 
 | 이름 | 담당 | 기술스택 | 자기소개 |
 | :---: | :---: | :---: | :---: |
@@ -15,22 +15,22 @@
 
 
 ***
-# Branch method for Saessac
+# 🪴Branch method for Saessac
 
-### 브랜치 생성
+### ▶️ 브랜치 생성
 git branch [ 브랜치명 ]
 
-### 확인
+### ▶️ 확인
 git branch 
 
-### 브랜치 선택
+### ▶️ 브랜치 선택
 git checkout [ 브랜치명 ]
 
-### 파일추가
+### ▶️ 파일추가
 git add .
 
-### 커밋메세지 작성
+### ▶️ 커밋메세지 작성
 git commit -m “커밋메세지 작성”
 
-### 푸쉬
+### ▶️ 푸쉬
 git push origin [ 브랜치명 ]
